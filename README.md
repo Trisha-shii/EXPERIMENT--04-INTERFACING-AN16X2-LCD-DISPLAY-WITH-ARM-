@@ -418,10 +418,13 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## Output screen shots of proteus  :
+<img width="1300" height="768" alt="Gemini_Generated_Image_68ic5d68ic5d68ic" src="https://github.com/user-attachments/assets/0ee4e748-678b-4ce4-b25c-301561dd1a12" />
+
  
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
- 
+ <img width="1113" height="928" alt="Gemini_Generated_Image_hpexvihpexvihpex" src="https://github.com/user-attachments/assets/0c9d1124-b0ad-4c47-894c-c521a93bc30a" />
+
  
 ## Result :
 Interfacing a lcd display with ARM microcontroller are simulated in proteus and the results are verified.
