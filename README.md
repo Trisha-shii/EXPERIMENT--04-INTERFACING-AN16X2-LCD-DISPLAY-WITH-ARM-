@@ -418,7 +418,8 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## Output screen shots of proteus  :
-<img width="1300" height="768" alt="Gemini_Generated_Image_68ic5d68ic5d68ic" src="https://github.com/user-attachments/assets/0ee4e748-678b-4ce4-b25c-301561dd1a12" />
+<img width="1300" height="768" alt="watermark-removed-Gemini_Generated_Image_68ic5d68ic5d68ic" src="https://github.com/user-attachments/assets/8bec0f39-3d3e-492c-addb-4ea1d1dbd749" />
+
 
  
  
