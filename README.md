@@ -35,6 +35,7 @@ Whereas in 8 bit mode we can send the 8-bit data directly in one stroke since we
 
  8-bit mode is faster and flawless than 4-bit mode. But the major drawback is that it needs 8 data lines connected to the microcontroller. This will make us run out of I/O pins on our MCU, so 4-bit mode is widely used. No control pins are used to set these modes. 
  LCD Commands:
+ 
 
 There are some preset commands instructions in LCD, which we need to send to LCD through some microcontroller. Some important command instructions are given below:
 
@@ -273,9 +274,9 @@ int main(void)
   Lcd_HandleTypeDef lcd;
   lcd = Lcd_create(ports, pins, GPIOB, GPIO_PIN_0, GPIOB, GPIO_PIN_1, LCD_4_BIT_MODE);
   Lcd_cursor(&lcd, 0,1);
-  Lcd_string(&lcd, "TRISHA PRIYADARSHNI PARIDA");
+  Lcd_string(&lcd, "TRISHA");
   Lcd_cursor(&lcd, 1,1);
-  Lcd_string(&lcd, "212224040025");
+  Lcd_string(&lcd, "212224230293");
 
 
 
